@@ -1,42 +1,46 @@
 <div align="center">
 
-<img src="./assets/header.svg?v=3" width="100%" alt="Luvin | Creative Full-Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:040b14&height=220&section=header&text=Luvin&fontSize=64&fontColor=E0F2FE&fontAlignY=36&desc=Creative%20Full-Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Luvin | Creative Full-Stack Developer"/>
 
-<br/>
+<a href="https://github.com/Luvin-2511">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=7DD3FC&center=true&vCenter=true&width=700&lines=Building+immersive+3D+web+experiences;Shipping+scalable+full-stack+systems;Exploring+GenAI+%26+vector+search;First%2C+solve+the+problem." alt="typing intro"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=Luvin-2511&color=0EA5E9&style=for-the-badge&label=GPU+HITS&labelColor=040b14" alt="profile views"/>
-<img src="https://img.shields.io/badge/STATUS-RENDERING-0EA5E9?style=for-the-badge&logo=statuspage&logoColor=7DD3FC&labelColor=040b14" alt="status rendering"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="./assets/s_whoami.svg?v=3" width="800" alt="whoami"/>
-<br/>
-<img src="./assets/terminal.svg?v=3" width="800" alt="terminal intro"/>
-</div>
-
-<br/>
-
-<div align="center">
-<img src="./assets/s_achievements.svg?v=3" width="800" alt="achievements"/>
-<br/>
-<img src="./assets/achievements.svg?v=3" width="800" alt="achievements list"/>
-</div>
-
-<br/>
-
-<div align="center">
-<img src="./assets/s_skills.svg?v=3" width="800" alt="skills"/>
-<br/>
-<img src="./assets/ticker.svg?v=3" width="800" alt="skills ticker"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,html,css,sass,react,nextjs,threejs,tailwind&theme=dark" alt="languages and frontend icons"/>
+
+<img src="https://komarev.com/ghpvc/?username=Luvin-2511&color=0EA5E9&style=for-the-badge&label=PROFILE+VIEWS&labelColor=040b14" alt="profile views"/>
+<img src="https://img.shields.io/github/followers/Luvin-2511?style=for-the-badge&logo=github&logoColor=7DD3FC&labelColor=040b14&color=0EA5E9" alt="followers"/>
+<img src="https://img.shields.io/github/stars/Luvin-2511?style=for-the-badge&logo=github&logoColor=7DD3FC&labelColor=040b14&color=0EA5E9&affiliations=OWNER" alt="stars"/>
+<img src="https://img.shields.io/github/last-commit/Luvin-2511/Luvin-2511?style=for-the-badge&logo=git&logoColor=7DD3FC&labelColor=040b14&color=0EA5E9&label=LAST+UPDATE" alt="last update"/>
+
+</div>
+
 <br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,rabbitmq,docker,kubernetes,aws,jenkins,nginx&theme=dark" alt="backend and infra icons"/>
+
+## `~/whoami`
+
+```bash
+$ cat luvin.json
+{
+  "role":    "Creative Full-Stack Developer",
+  "focus":   ["Immersive 3D web", "Scalable backends", "GenAI apps"],
+  "stack":   ["React", "Next.js", "Three.js", "Node.js", "Kubernetes"],
+  "mindset": "First, solve the problem. Then, write the code."
+}
+```
+
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma,postman&theme=dark" alt="tools icons"/>
+
+## `~/skills`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,html,css,sass,react,nextjs,threejs,tailwind&theme=dark" alt="languages and frontend"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,rabbitmq,docker,kubernetes,aws,jenkins,nginx&theme=dark" alt="backend and infra"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma,postman&theme=dark" alt="tools"/>
+
 </div>
 
 ```glsl
@@ -48,41 +52,56 @@
 
 <br/>
 
+## `~/projects`
+
 <div align="center">
-<img src="./assets/s_projects.svg?v=3" width="800" alt="projects"/>
-<br/>
-<!-- TODO: point each href at the repo or live URL -->
-<a href="https://github.com/Luvin-2511"><img src="./assets/card_ember.svg?v=3" width="800" alt="Ember project"/></a>
-<br/>
-<a href="https://github.com/Luvin-2511"><img src="./assets/card_quicklive.svg?v=3" width="800" alt="QuickLive project"/></a>
-<br/>
-<a href="https://github.com/Luvin-2511"><img src="./assets/card_memex.svg?v=3" width="800" alt="Memex project"/></a>
+
+<a href="https://github.com/Luvin-2511/Ember"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Luvin-2511&repo=Ember&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=7DD3FC&text_color=E0F2FE&bg_color=040b14" alt="Ember"/></a>
+<a href="https://github.com/Luvin-2511/QuickLive"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Luvin-2511&repo=QuickLive&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=7DD3FC&text_color=E0F2FE&bg_color=040b14" alt="QuickLive"/></a>
+<a href="https://github.com/Luvin-2511/Memex"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Luvin-2511&repo=Memex&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=7DD3FC&text_color=E0F2FE&bg_color=040b14" alt="Memex"/></a>
+
 </div>
 
 <br/>
 
+## `~/stats`
+
 <div align="center">
-<img src="./assets/s_stats.svg?v=3" width="800" alt="github stats"/>
+
+<table>
+<tr>
+<td align="center" valign="top">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Luvin-2511&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=040b14&title_color=0EA5E9&icon_color=7DD3FC&text_color=E0F2FE&ring_color=0EA5E9" alt="GitHub stats"/>
+</td>
+<td align="center" valign="top">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luvin-2511&layout=compact&langs_count=8&hide_border=true&bg_color=040b14&title_color=0EA5E9&text_color=E0F2FE" alt="Top languages"/>
+</td>
+</tr>
+</table>
+
+<img src="https://streak-stats.demolab.com?user=Luvin-2511&hide_border=true&background=040B14&ring=0EA5E9&fire=7DD3FC&stroke=0EA5E9&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=7DD3FC&sideLabels=E0F2FE&dates=7DD3FC" alt="Streak stats" width="720"/>
+
 <br/>
 
-<img src="./assets/generated/stats.svg?v=3" width="392" alt="GitHub stats"/>
-<img src="./assets/generated/langs.svg?v=3" width="392" alt="Top languages"/>
+<img src="https://leetcard.jacoblin.cool/luvin-2511?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" width="600"/>
 
-<img src="./assets/generated/streak.svg?v=3" width="800" alt="Streak stats"/>
+<br/>
 
-<!-- Generated hourly by .github/workflows/profile.yml from live GitHub data and committed to assets/generated/ -->
-<img src="./assets/generated/contrib-graph.svg?v=3" alt="Contribution graph" width="800"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Luvin-2511&bg_color=040b14&color=7DD3FC&line=0EA5E9&point=E0F2FE&area=true&area_color=0EA5E9&hide_border=true" alt="Contribution graph" width="100%"/>
 
-<img src="./assets/generated/trophies.svg?v=3" alt="GitHub trophies" width="800"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Luvin-2511&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="Trophies"/>
 
-<img src="./assets/generated/snake-dark.svg?v=3" alt="Contribution snake" width="95%"/>
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Luvin-2511/Luvin-2511/output/github-snake-dark.svg" alt="Contribution snake" width="95%"/>
+
 </div>
 
 <br/>
 
+## `~/contact`
+
 <div align="center">
-<img src="./assets/s_contact.svg?v=3" width="800" alt="contact"/>
-<br/>
 
 [![Email](https://img.shields.io/badge/Email-040b14?style=for-the-badge&logo=gmail&logoColor=7DD3FC)](mailto:luvin2511@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-040b14?style=for-the-badge&logo=linkedin&logoColor=7DD3FC)](https://linkedin.com/in/luvin-2511)
@@ -94,6 +113,6 @@
 
 > *"First, solve the problem. Then, write the code."* — John Johnson
 
-<img src="./assets/footer.svg?v=3" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:040b14&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
