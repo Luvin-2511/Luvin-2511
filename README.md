@@ -1,152 +1,76 @@
 <div align="center">
 
-<h1>⚡ Luvin</h1>
+<img src="assets/header.svg" width="100%" alt="Luvin, Creative Full-Stack Developer"/>
 
-<h3>Creative Full-Stack Developer</h3>
-
-<p><i>Immersive 3D web &nbsp;·&nbsp; Scalable systems &nbsp;·&nbsp; GenAI &amp; vector search</i></p>
-
-<p>
-  <a href="https://portfolio-kappa-three-9z04v2ln1e.vercel.app/"><b>🌐 Portfolio</b></a> &nbsp;│&nbsp;
-  <a href="https://linkedin.com/in/luvin-2511"><b>💼 LinkedIn</b></a> &nbsp;│&nbsp;
-  <a href="mailto:luvin2511@gmail.com"><b>✉️ Email</b></a> &nbsp;│&nbsp;
-  <a href="https://github.com/Luvin-2511?tab=repositories"><b>📦 Repositories</b></a>
-</p>
+<a href="https://portfolio-kappa-three-9z04v2ln1e.vercel.app/"><b>🌐 Portfolio</b></a> &nbsp;│&nbsp;
+<a href="https://linkedin.com/in/luvin-2511"><b>💼 LinkedIn</b></a> &nbsp;│&nbsp;
+<a href="mailto:luvin2511@gmail.com"><b>✉️ Email</b></a> &nbsp;│&nbsp;
+<a href="https://github.com/Luvin-2511?tab=repositories"><b>📦 Repositories</b></a>
 
 </div>
 
-> [!TIP]
-> **First, solve the problem. Then, write the code.**
+<br/>
 
----
+<img src="assets/s_whoami.svg" width="100%" alt="whoami"/>
+<img src="assets/terminal.svg" width="100%" alt="terminal"/>
 
-## 🧭 &nbsp;About
+<br/>
 
-```bash
-$ cat luvin.json
-{
-  "role":    "Creative Full-Stack Developer",
-  "focus":   ["Immersive 3D web", "Scalable backends", "GenAI apps"],
-  "stack":   ["React", "Next.js", "Three.js", "Node.js", "Kubernetes"],
-  "mindset": "First, solve the problem. Then, write the code."
-}
-```
+<img src="assets/s_skills.svg" width="100%" alt="arsenal"/>
+<img src="assets/ticker.svg" width="100%" alt="Tech stack"/>
 
-```mermaid
-mindmap
-  root((Luvin))
-    Creative
-      Three.js
-      React Three Fiber
-      GSAP
-      GLSL
-    Full-Stack
-      React
-      Next.js
-      Node.js
-      MongoDB
-    GenAI
-      Gemini
-      Mistral AI
-      LangChain.js
-      Vector Search
-    Infra
-      Docker
-      Kubernetes
-      AWS EKS
-      Jenkins
-```
+<br/>
 
----
-
-## 🛠️ &nbsp;Tech Stack
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**🧑‍💻 Languages**<br/>
-`C++` `Python` `Java`<br/>
-`JavaScript` `TypeScript`
-
-</td>
-<td width="33%" valign="top">
-
-**🎨 Frontend**<br/>
-`React` `Next.js` `Tailwind`<br/>
-`Sass` `HTML` `CSS`
-
-</td>
-<td width="33%" valign="top">
-
-**🌌 Creative**<br/>
-`Three.js` `R3F` `GSAP`<br/>
-`GLSL` `Framer Motion` `Lenis`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**⚙️ Backend**<br/>
-`Node.js` `Express` `MongoDB`<br/>
-`Redis` `RabbitMQ`
-
-</td>
-<td valign="top">
-
-**🤖 GenAI**<br/>
-`Gemini` `Mistral AI` `LangChain.js`<br/>
-`Embeddings` `Vector Search`
-
-</td>
-<td valign="top">
-
-**☁️ Infra & Tools**<br/>
-`Docker` `Kubernetes` `AWS EKS`<br/>
-`Jenkins` `Nginx` `Git` `Linux`
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 &nbsp;Live Dashboard
-
-<sub>🔴 Fetched from the GitHub API and refreshed every 6 hours</sub>
-
-<!--START:stats-->
-<!--END:stats-->
-
-### 🔥 Contribution Heatmap
-
-<!--START:heat-->
-<!--END:heat-->
-
-### 💻 Language Breakdown
-
-<!--START:langs-->
-<!--END:langs-->
-
----
-
-## 🚀 &nbsp;Projects
-
-<!--START:repos-->
-<!--END:repos-->
-
----
-
-## ⚡ &nbsp;Recent Activity
-
-<!--START:activity-->
-<!--END:activity-->
-
----
+<img src="assets/s_stats.svg" width="100%" alt="git stats --live"/>
 
 <div align="center">
 
-<sub>Built with plain Markdown, GitHub Actions and the GitHub API. No images, no third-party widgets.</sub>
+<img src="assets/generated/stats.svg" width="49%" alt="GitHub stats"/>
+<img src="assets/generated/langs.svg" width="49%" alt="Languages"/>
+
+<img src="assets/generated/streak.svg" width="100%" alt="Streak"/>
+<img src="assets/generated/contrib-graph.svg" width="100%" alt="Contribution graph"/>
+<img src="assets/generated/trophies.svg" width="100%" alt="Trophies"/>
+
+</div>
+
+<br/>
+
+<img src="assets/s_play.svg" width="100%" alt="play snake"/>
+
+<!--START:game-->
+<div align="center">
+
+<a href="https://github.com/Luvin-2511/Luvin-2511/issues/new?title=snake%7Cnew&amp;body=Just+press+%22Submit+new+issue%22.+Don%27t+edit+the+title."><img src="assets/game/btn_new.svg" width="132" alt="Start game"/></a>
+
+<sub>Snake on my real contribution graph. Click start, press <i>Submit new issue</i>, and the board appears.</sub>
+
+</div>
+<!--END:game-->
+
+<br/>
+
+<img src="assets/s_projects.svg" width="100%" alt="ls ~/builds"/>
+
+<a href="https://github.com/Luvin-2511/Ember"><img src="assets/card_ember.svg" width="100%" alt="Ember"/></a>
+<a href="https://github.com/Luvin-2511/QuickLive"><img src="assets/card_quicklive.svg" width="100%" alt="QuickLive"/></a>
+<a href="https://github.com/Luvin-2511/Memex"><img src="assets/card_memex.svg" width="100%" alt="Memex"/></a>
+
+<br/>
+
+<img src="assets/s_achievements.svg" width="100%" alt="git log --awards"/>
+<img src="assets/achievements.svg" width="100%" alt="Achievements"/>
+
+<br/>
+
+<img src="assets/s_contact.svg" width="100%" alt="ping luvin --reach"/>
+
+<div align="center">
+
+<a href="mailto:luvin2511@gmail.com"><b>✉️ luvin2511@gmail.com</b></a> &nbsp;│&nbsp;
+<a href="https://linkedin.com/in/luvin-2511"><b>💼 linkedin.com/in/luvin-2511</b></a> &nbsp;│&nbsp;
+<a href="https://portfolio-kappa-three-9z04v2ln1e.vercel.app/"><b>🌐 Portfolio</b></a>
+
+<img src="assets/footer.svg" width="100%" alt=""/>
 
 </div>
