@@ -1,18 +1,26 @@
 <div align="center">
 
-# Luvin
+<h1>⚡ Luvin</h1>
 
-### Creative Full-Stack Developer
+<h3>Creative Full-Stack Developer</h3>
 
-*Building immersive 3D web experiences · Shipping scalable systems · Exploring GenAI & vector search*
+<p><i>Immersive 3D web &nbsp;·&nbsp; Scalable systems &nbsp;·&nbsp; GenAI &amp; vector search</i></p>
 
-[Portfolio](https://portfolio-kappa-three-9z04v2ln1e.vercel.app/) · [LinkedIn](https://linkedin.com/in/luvin-2511) · [Email](mailto:luvin2511@gmail.com)
+<p>
+  <a href="https://portfolio-kappa-three-9z04v2ln1e.vercel.app/"><b>🌐 Portfolio</b></a> &nbsp;│&nbsp;
+  <a href="https://linkedin.com/in/luvin-2511"><b>💼 LinkedIn</b></a> &nbsp;│&nbsp;
+  <a href="mailto:luvin2511@gmail.com"><b>✉️ Email</b></a> &nbsp;│&nbsp;
+  <a href="https://github.com/Luvin-2511?tab=repositories"><b>📦 Repositories</b></a>
+</p>
 
 </div>
 
+> [!TIP]
+> **First, solve the problem. Then, write the code.**
+
 ---
 
-## `~/whoami`
+## 🧭 &nbsp;About
 
 ```bash
 $ cat luvin.json
@@ -24,34 +32,113 @@ $ cat luvin.json
 }
 ```
 
-## `~/stack`
+```mermaid
+mindmap
+  root((Luvin))
+    Creative
+      Three.js
+      React Three Fiber
+      GSAP
+      GLSL
+    Full-Stack
+      React
+      Next.js
+      Node.js
+      MongoDB
+    GenAI
+      Gemini
+      Mistral AI
+      LangChain.js
+      Vector Search
+    Infra
+      Docker
+      Kubernetes
+      AWS EKS
+      Jenkins
+```
 
-| Area | Tools |
-| :-- | :-- |
-| **Languages** | C++ · Python · Java · JavaScript · TypeScript |
-| **Frontend** | React · Next.js · Tailwind · Sass · HTML · CSS |
-| **Creative** | Three.js · React Three Fiber · GSAP · GLSL · Framer Motion · Lenis |
-| **Backend** | Node.js · Express · MongoDB · Redis · RabbitMQ |
-| **GenAI** | Gemini · Mistral AI · LangChain.js · Embeddings · Vector Search |
-| **Infra** | Docker · Kubernetes · AWS EKS · Jenkins · Nginx |
-| **Tools** | Git · GitHub · Linux · VS Code · Figma · Postman |
+---
 
-## `~/stats` · live
+## 🛠️ &nbsp;Tech Stack
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🧑‍💻 Languages**<br/>
+`C++` `Python` `Java`<br/>
+`JavaScript` `TypeScript`
+
+</td>
+<td width="33%" valign="top">
+
+**🎨 Frontend**<br/>
+`React` `Next.js` `Tailwind`<br/>
+`Sass` `HTML` `CSS`
+
+</td>
+<td width="33%" valign="top">
+
+**🌌 Creative**<br/>
+`Three.js` `R3F` `GSAP`<br/>
+`GLSL` `Framer Motion` `Lenis`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**⚙️ Backend**<br/>
+`Node.js` `Express` `MongoDB`<br/>
+`Redis` `RabbitMQ`
+
+</td>
+<td valign="top">
+
+**🤖 GenAI**<br/>
+`Gemini` `Mistral AI` `LangChain.js`<br/>
+`Embeddings` `Vector Search`
+
+</td>
+<td valign="top">
+
+**☁️ Infra & Tools**<br/>
+`Docker` `Kubernetes` `AWS EKS`<br/>
+`Jenkins` `Nginx` `Git` `Linux`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 &nbsp;Live Dashboard
+
+<sub>🔴 Fetched from the GitHub API and refreshed every 6 hours</sub>
 
 <!--START:stats-->
 <!--END:stats-->
 
-## `~/languages` · live
+### 🔥 Contribution Heatmap
+
+<!--START:heat-->
+<!--END:heat-->
+
+### 💻 Language Breakdown
 
 <!--START:langs-->
 <!--END:langs-->
 
-## `~/projects` · live
+---
+
+## 🚀 &nbsp;Projects
 
 <!--START:repos-->
 <!--END:repos-->
 
-## `~/activity` · live
+---
+
+## ⚡ &nbsp;Recent Activity
 
 <!--START:activity-->
 <!--END:activity-->
@@ -60,8 +147,6 @@ $ cat luvin.json
 
 <div align="center">
 
-<sub>Stats, languages, projects and activity above are fetched from the GitHub API and refreshed every 6 hours by GitHub Actions.</sub>
-
-*"First, solve the problem. Then, write the code."* — John Johnson
+<sub>Built with plain Markdown, GitHub Actions and the GitHub API. No images, no third-party widgets.</sub>
 
 </div>
